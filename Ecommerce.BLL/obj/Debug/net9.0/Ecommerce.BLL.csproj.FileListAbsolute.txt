@@ -1,0 +1,15 @@
+H:\Ecommerce Task\Ecommerce.Api\Ecommerce.BLL\obj\Debug\net9.0\Ecommerce.BLL.csproj.AssemblyReference.cache
+H:\Ecommerce Task\Ecommerce.Api\Ecommerce.BLL\obj\Debug\net9.0\Ecommerce.BLL.GeneratedMSBuildEditorConfig.editorconfig
+H:\Ecommerce Task\Ecommerce.Api\Ecommerce.BLL\obj\Debug\net9.0\Ecommerce.BLL.AssemblyInfoInputs.cache
+H:\Ecommerce Task\Ecommerce.Api\Ecommerce.BLL\obj\Debug\net9.0\Ecommerce.BLL.AssemblyInfo.cs
+H:\Ecommerce Task\Ecommerce.Api\Ecommerce.BLL\obj\Debug\net9.0\Ecommerce.BLL.csproj.CoreCompileInputs.cache
+H:\Ecommerce Task\Ecommerce.Api\Ecommerce.BLL\bin\Debug\net9.0\Ecommerce.BLL.deps.json
+H:\Ecommerce Task\Ecommerce.Api\Ecommerce.BLL\bin\Debug\net9.0\Ecommerce.BLL.dll
+H:\Ecommerce Task\Ecommerce.Api\Ecommerce.BLL\bin\Debug\net9.0\Ecommerce.BLL.pdb
+H:\Ecommerce Task\Ecommerce.Api\Ecommerce.BLL\bin\Debug\net9.0\Ecommerce.DAL.dll
+H:\Ecommerce Task\Ecommerce.Api\Ecommerce.BLL\bin\Debug\net9.0\Ecommerce.DAL.pdb
+H:\Ecommerce Task\Ecommerce.Api\Ecommerce.BLL\obj\Debug\net9.0\Ecommerc.B8F18BEB.Up2Date
+H:\Ecommerce Task\Ecommerce.Api\Ecommerce.BLL\obj\Debug\net9.0\Ecommerce.BLL.dll
+H:\Ecommerce Task\Ecommerce.Api\Ecommerce.BLL\obj\Debug\net9.0\refint\Ecommerce.BLL.dll
+H:\Ecommerce Task\Ecommerce.Api\Ecommerce.BLL\obj\Debug\net9.0\Ecommerce.BLL.pdb
+H:\Ecommerce Task\Ecommerce.Api\Ecommerce.BLL\obj\Debug\net9.0\ref\Ecommerce.BLL.dll

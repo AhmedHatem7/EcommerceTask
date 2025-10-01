@@ -1,0 +1,49 @@
+{
+  "Files": [
+    {
+      "Id": "H:\\Ecommerce Task\\Ecommerce.Api\\Ecommerce.Api\\wwwroot\\uploads\\123.jpg",
+      "PackagePath": "staticwebassets\\uploads\\123.jpg"
+    },
+    {
+      "Id": "H:\\Ecommerce Task\\Ecommerce.Api\\Ecommerce.Api\\wwwroot\\uploads\\46cfed56-1324-49be-8d77-27cbdd748e00_Beuty1.jpg",
+      "PackagePath": "staticwebassets\\uploads\\46cfed56-1324-49be-8d77-27cbdd748e00_Beuty1.jpg"
+    },
+    {
+      "Id": "H:\\Ecommerce Task\\Ecommerce.Api\\Ecommerce.Api\\wwwroot\\uploads\\4c8bde8f-271e-4bfe-b4ae-7b7f0ebe183a_1 (23).jpg",
+      "PackagePath": "staticwebassets\\uploads\\4c8bde8f-271e-4bfe-b4ae-7b7f0ebe183a_1 (23).jpg"
+    },
+    {
+      "Id": "H:\\Ecommerce Task\\Ecommerce.Api\\Ecommerce.Api\\wwwroot\\uploads\\7d25e319-c9c3-42ff-a9f7-e3e8d84dc3c6_1 (23).jpg",
+      "PackagePath": "staticwebassets\\uploads\\7d25e319-c9c3-42ff-a9f7-e3e8d84dc3c6_1 (23).jpg"
+    },
+    {
+      "Id": "H:\\Ecommerce Task\\Ecommerce.Api\\Ecommerce.Api\\wwwroot\\uploads\\8118153e-691c-4a32-a965-ba9e6f21499b_1 (15).jpg",
+      "PackagePath": "staticwebassets\\uploads\\8118153e-691c-4a32-a965-ba9e6f21499b_1 (15).jpg"
+    },
+    {
+      "Id": "H:\\Ecommerce Task\\Ecommerce.Api\\Ecommerce.Api\\wwwroot\\uploads\\e412c164-3276-4b36-be31-6187b0b7272f_1 (14).jpg",
+      "PackagePath": "staticwebassets\\uploads\\e412c164-3276-4b36-be31-6187b0b7272f_1 (14).jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Ecommerce.Api.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.Ecommerce.Api.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.Ecommerce.Api.props",
+      "PackagePath": "build\\Ecommerce.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.Ecommerce.Api.props",
+      "PackagePath": "buildMultiTargeting\\Ecommerce.Api.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.Ecommerce.Api.props",
+      "PackagePath": "buildTransitive\\Ecommerce.Api.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
